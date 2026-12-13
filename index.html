@@ -12,6 +12,7 @@
 <meta property="og:site_name" content="AMAZONIA WORKS">
 <meta property="og:url" content="https://amazoniaworks.com/">
 <meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_GB">
 <meta property="og:title" content="AMAZONIA WORKS — Applied Deep-Tech da Amazônia para o mundo">
 <meta property="og:description" content="Software científico, plataformas de dados e IA aplicada para pesquisa, indústria e governo. Construído na Amazônia, para o mundo.">
 <meta property="og:image" content="https://amazoniaworks.com/og-image-1200x630.jpg">
@@ -33,9 +34,13 @@ body{margin:0;background-color:var(--bg);color:var(--ink);font:400 17px/1.6 syst
   background-image:radial-gradient(60rem 36rem at 72% 16%,rgba(52,211,153,.13),transparent 62%),radial-gradient(40rem 28rem at 10% 90%,rgba(251,191,36,.07),transparent 60%);background-repeat:no-repeat}
 main{min-height:100%;display:grid;place-items:center;padding:clamp(24px,6vw,80px)}
 .card{width:min(100%,42rem)}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem}
 .brand{display:inline-flex;align-items:center;gap:.8rem;min-height:48px;color:var(--ink);text-decoration:none;font:500 .8rem/1 var(--mono);letter-spacing:.28em;text-transform:uppercase}
 .brand svg{width:40px;height:40px;flex:none}
-.code{margin:3rem 0 0;font:500 .8rem/1 var(--mono);letter-spacing:.28em;text-transform:uppercase;color:var(--bio)}
+.aw-lang-switch{display:inline-flex;flex-wrap:wrap;gap:.35rem;padding:.2rem;border:1px solid var(--rule);border-radius:999px;background:rgba(11,31,24,.7)}
+.aw-lang-btn{display:inline-flex;align-items:center;gap:.35rem;min-height:36px;padding:0 .75rem;border:1px solid transparent;border-radius:999px;background:transparent;color:var(--soft);font:500 .8rem/1.1 inherit;text-decoration:none}
+.aw-lang-btn:hover{color:var(--ink);border-color:var(--rule)}
+.code{margin:2.6rem 0 0;font:500 .8rem/1 var(--mono);letter-spacing:.28em;text-transform:uppercase;color:var(--bio)}
 h1{margin:1rem 0 0;font:400 clamp(2.2rem,7.2vw,4.2rem)/1.05 Georgia,"Times New Roman",serif;letter-spacing:-.02em;text-wrap:balance}
 p{margin:1.4rem 0 0;max-width:34rem;color:var(--soft)}
 p strong{color:var(--ink);font-weight:600}
@@ -48,14 +53,20 @@ p.en{margin-top:.5rem;font-size:.94rem;color:var(--faint)}
 a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 </style></head><body>
 <main><div class="card">
-  <a class="brand" href="https://amazoniaworks.com/" aria-label="AMAZONIA WORKS — amazoniaworks.com"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#0b1f18"/><path d="M20 5C9 12 7 25 14 33c5 4 14 1 18-7 3-8-1-17-12-21z" fill="none" stroke="#34d399" stroke-width="2.2"/><path d="M20 9v22M14.5 16h11M12.5 22h15" stroke="#34d399" stroke-width="1.4" stroke-opacity=".7"/><circle cx="20" cy="20" r="2.8" fill="#fbbf24"/></svg>AMAZONIA WORKS</a>
-  <p class="code">Novo endereço</p>
+  <div class="top">
+    <a class="brand" href="https://amazoniaworks.com/" aria-label="AMAZONIA WORKS — amazoniaworks.com"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#0b1f18"/><path d="M20 5C9 12 7 25 14 33c5 4 14 1 18-7 3-8-1-17-12-21z" fill="none" stroke="#34d399" stroke-width="2.2"/><path d="M20 9v22M14.5 16h11M12.5 22h15" stroke="#34d399" stroke-width="1.4" stroke-opacity=".7"/><circle cx="20" cy="20" r="2.8" fill="#fbbf24"/></svg>AMAZONIA WORKS</a>
+    <nav class="aw-lang-switch" aria-label="Idioma / Language">
+      <a class="aw-lang-btn" href="https://amazoniaworks.com/?lang=pt-BR" lang="pt-BR"><span aria-hidden="true">🇧🇷</span> Português (Brasil)</a>
+      <a class="aw-lang-btn" href="https://amazoniaworks.com/?lang=en-GB" lang="en-GB"><span aria-hidden="true">🇬🇧</span> English (UK)</a>
+    </nav>
+  </div>
+  <p class="code">Novo endereço · New address</p>
   <h1>Este site mudou de endereço.</h1>
   <p>A página da AMAZONIA WORKS agora fica em <strong>amazoniaworks.com</strong>. Você será levado para lá automaticamente; se isso não acontecer, use o botão abaixo.</p>
-  <p class="en" lang="en">This site has moved to amazoniaworks.com. You should be redirected automatically; if not, use the button below.</p>
+  <p class="en" lang="en-GB">This site has moved to amazoniaworks.com. You should be redirected automatically; if not, use the button below.</p>
   <div class="actions">
-    <a class="btn primary" href="https://amazoniaworks.com/">Ir para amazoniaworks.com</a>
-    <a class="btn" href="biomapabrasil/">Abrir o BioMapaBrasil</a>
+    <a class="btn primary" href="https://amazoniaworks.com/">Ir para amazoniaworks.com · Go to amazoniaworks.com</a>
+    <a class="btn" href="biomapabrasil/">BioMapaBrasil</a>
   </div>
 </div></main>
 </body></html>
